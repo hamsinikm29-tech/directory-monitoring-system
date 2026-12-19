@@ -1,0 +1,4 @@
+[2026-12-19 09:09:21] START    PID 10534 watching .
+[2026-12-19 09:09:26] CREATED  monito.log
+[2026-12-19 09:13:36] CREATED  testfile.txt
+[2026-12-19 09:16:31] REMOVED  testfile.txt
